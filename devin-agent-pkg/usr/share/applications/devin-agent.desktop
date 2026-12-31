@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Devin Agent
+Comment=Background command channel for Devin Desktop
+GenericName=Agent Service
+Exec=/usr/local/bin/devin-agent
+Icon=devin-agent
+Type=Application
+Terminal=false
+StartupNotify=false
+StartupWMClass=devin-agent
+Categories=System;Utility;
+Keywords=devin;agent;background;

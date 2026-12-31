@@ -1,0 +1,6 @@
+*.deb
+*.out
+*.log
+*.cmd
+*.lock
+.DS_Store

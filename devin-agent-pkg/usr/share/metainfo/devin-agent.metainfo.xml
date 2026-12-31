@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>devin-agent.desktop</id>
+  <name>Devin Agent</name>
+  <summary>Background command channel for Devin Desktop</summary>
+  <metadata_license>MIT</metadata_license>
+  <description><p>Runs the Devin agent command channel in the background.</p></description>
+  <launchable type="desktop-id">devin-agent.desktop</launchable>
+</component>

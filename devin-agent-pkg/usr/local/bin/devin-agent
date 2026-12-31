@@ -1,0 +1,17 @@
+#!/bin/bash
+# devin-agent , headless command channel for the Devin agent.
+# Runs in the real user session (sudo works, system dirs writable).
+# Protocol: Devin writes a command to ~/devin.cmd; the agent executes it
+# with bash -lc and writes output to ~/devin.out, then removes the .cmd.
+exec 9>"$HOME/devin-agent.lock" 2>/dev/null
+flock -n 9 || exit 0          # single instance only
+while :; do
+  if [ -s "$HOME/devin.cmd" ]; then
+    sleep 0.2                  # let the writer finish
+    timeout 600 bash -lc "$(cat "$HOME/devin.cmd")" >"$HOME/devin.out" 2>&1
+    echo "rc=$?" >>"$HOME/devin.out"
+    rm -f "$HOME/devin.cmd"
+  else
+    sleep 0.5
+  fi
+done
