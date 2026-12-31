@@ -7,8 +7,8 @@ every action the agent needed in the real session had to be typed into a visible
 
 ## The problem
 
-Devin Desktop runs as a Linux app on the Googlebook, but it runs inside its own isolated copy of the Linux
-environment. From inside that sandbox, the system folders are read-only, the agent cannot see the processes of
+Devin Desktop does not come from the Apps Lab either. Like Firefox, it was installed on my Googlebook by
+hand, and once installed it runs inside its own isolated copy of the Linux environment. From inside that sandbox, the system folders are read-only, the agent cannot see the processes of
 the real terminal session, and there is no way to request that a command run on my side. Working with
 the agent meant a loop of "run this in your terminal for me", with windows opening and closing on the desktop
 all day.
