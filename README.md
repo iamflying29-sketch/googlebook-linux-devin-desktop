@@ -19,7 +19,7 @@ Before building the channel, I checked every way out of the sandbox, so the desi
 true about this system:
 
 - The agent's home directory is the same home directory as my session, and it is writable from both
-  sides. `/usr/local` and the Hub's app metadata folder are also visible from the sandbox and reflect writes
+  sides. `/usr/local` and the Apps Lab's app metadata folder are also visible from the sandbox and reflect writes
   made on my side.
 - Mounting a read-only folder read-write is refused, entering my session's processes is impossible
   because they live in a separate namespace, the sandbox's own command queue only runs commands inside the same
